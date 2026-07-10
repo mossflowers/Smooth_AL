@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pymysql
+python-dotenv
+numpy
+openai
+instructor
+pydantic
+bcrypt
