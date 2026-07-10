@@ -6,9 +6,10 @@ Smooth-AL is a prototype adaptive learning system for English subjunctive mood l
 
 ## Demo
 
-<video src="assets/smooth-al-demo.mp4" controls width="100%"></video>
 
-If the video player does not render on your GitHub page, open the demo here: [assets/smooth-al-demo.mp4](assets/smooth-al-demo.mp4).
+https://github.com/user-attachments/assets/e1fa4201-77ca-47e5-9823-619586716cd8
+
+
 
 ## Why This Project
 
