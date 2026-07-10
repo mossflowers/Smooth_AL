@@ -6,9 +6,10 @@ Smooth-AL 是一个面向英语虚拟语气学习的自适应学习系统原型�
 
 ## 演示视频
 
-<video src="assets/smooth-al-demo.mp4" controls width="100%"></video>
 
-如果 GitHub 页面没有直接显示播放器，可以点击打开视频：[assets/smooth-al-demo.mp4](assets/smooth-al-demo.mp4)。
+https://github.com/user-attachments/assets/df833cec-876b-4d6c-ae0e-9157ad438a46
+
+
 
 ## 项目动机
 
